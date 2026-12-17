@@ -3,20 +3,24 @@ import os
 
 LIMIT = 800
 
-ENTRY = """Velvet Cafe Simmer Pot (room scent only)
+ENTRY = """Velvet Café Simmer Pot
+Room scent only: never on skin, never to drink.
 
+YOU NEED
 500 ml water
-2 tbsp whole coffee beans, lightly cracked
-1 tbsp vanilla extract
+12 g (2 tbsp) whole coffee beans, lightly cracked
+15 ml vanilla extract (5 ml now, 10 ml later)
 2 green cardamom pods, cracked
-1 strip orange peel
+1 strip orange peel, 5 x 2 cm, no white pith
 
-1. Put everything in a small saucepan.
-2. Bring just to a simmer, then turn to the lowest heat so it barely steams. Never boil.
-3. Top up with hot water every 30 minutes. Lasts about 2 hours.
-4. Turn off the heat when you leave the room. Not for skin; do not drink.
+STEPS
+1. Put everything but the later 10 ml vanilla in a small saucepan.
+2. Heat until it just steams, then turn to the lowest setting. Never boil: boiled coffee smells burnt.
+3. After 1 hour, add the last 10 ml vanilla and 150 ml hot water: vanilla fades faster than coffee.
+4. Top up with hot water when half gone. Lasts 2-3 hours. Switch off when you leave the room.
 
-Scent: a warm cafe roast softened by vanilla custard, with cardamom and orange adding a polished lift.
+SCENT
+Fresh espresso folded into warm vanilla custard. Cardamom adds a cool, creamy spice and orange a faint bright edge: a quiet hotel café at 7 a.m.
 """
 
 
