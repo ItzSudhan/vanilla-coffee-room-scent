@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/ItzSudhan/vanilla-coffee-room-scent/rank.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
 [![reward](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/ItzSudhan/vanilla-coffee-room-scent/reward.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
 
-A vanilla-coffee simmer pot room scent from kitchen ingredients (coffee beans, vanilla, cardamom, orange peel) with exact amounts, low-heat steps and a scent description, under 800 characters. Room use only. `main.py` writes it to `entry.txt`.
+A vanilla-coffee simmer pot room scent from kitchen ingredients (coffee beans, vanilla, cardamom, orange peel) with exact amounts, staged vanilla, a balance fix step and a scent description, under 800 characters. Room use only. `main.py` writes it to `entry.txt`.
 
 ## Run it
 

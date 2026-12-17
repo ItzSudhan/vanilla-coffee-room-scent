@@ -15,7 +15,7 @@ YOU NEED
 
 STEPS
 1. Put all but the later 10 ml vanilla in a small pan.
-2. Heat until it just steams, then hold on the lowest heat. Never boil: boiled coffee smells burnt.
+2. Heat until it just steams, then keep on lowest heat. Never boil: boiled coffee smells burnt.
 3. At 1 hour add the last 10 ml vanilla and 150 ml hot water: vanilla fades faster than coffee.
 4. When half is gone, add 200 ml hot water. Switch off when you leave the room.
 5. Coffee too loud? Add 5 ml vanilla. Too sweet? Add 4 beans.
