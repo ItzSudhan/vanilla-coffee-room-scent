@@ -18,7 +18,7 @@ STEPS
 1. Heavy pan, medium heat: melt the sugar unstirred to deep amber, about 4 min.
 2. Off the heat add 100 ml water (it spits: stand back), stir, add 500 ml.
 3. Add vanilla seeds and pod, bay, salt. Steam, never boil.
-4. At 10 min add the coffee; keep on lowest heat. Add 100 ml hot water every 45 min. Off when you go out.
+4. At 10 min add the coffee; keep on lowest heat. Add 100 ml hot water every 45 min. Never leave it unattended.
 5. Sniff at 20 min. Coffee sharp? Add 5 g sugar. Flat? Add 4 beans.
 
 SCENT
