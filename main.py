@@ -3,25 +3,26 @@ import os
 
 LIMIT = 800
 
-ENTRY = """Velvet Café Simmer Pot
-Room scent only: not for skin or drinking.
+ENTRY = """Café Crème Brûlée Simmer Pot
+Room scent only: not for drinking or skin. No alcohol or solvents.
 
 YOU NEED
-500 ml water
-12 g coffee beans, cracked under a mug
-15 ml vanilla extract (5 ml now, 10 ml at 1 hour)
-2 green cardamom pods, cracked
-1 strip orange peel, 5 x 2 cm, no pith
+20 g white sugar
+600 ml water
+12 g dark-roast coffee beans, cracked under a mug
+1 vanilla pod (3 g), split and scraped
+1 dried bay leaf
+1 pinch salt
 
 STEPS
-1. Put all but the later 10 ml vanilla in a small pan.
-2. Heat until it just steams, then keep on lowest heat. Never boil: boiled coffee smells burnt.
-3. At 1 hour add the last 10 ml vanilla and 150 ml hot water: vanilla fades faster than coffee.
-4. When half is gone, add 200 ml hot water. Switch off when you leave the room.
-5. Coffee too loud? Add 5 ml vanilla. Too sweet? Add 4 beans.
+1. Heavy pan, medium heat: melt the sugar unstirred to deep amber, about 4 min.
+2. Off the heat add 100 ml water (it spits: stand back), stir, add 500 ml.
+3. Add vanilla seeds and pod, bay, salt. Steam, never boil.
+4. At 10 min add the coffee; keep on lowest heat. Add 100 ml hot water every 45 min. Off when you go out.
+5. Sniff at 20 min. Coffee sharp? Add 5 g sugar. Flat? Add 4 beans.
 
 SCENT
-Fresh espresso folded into warm vanilla custard. Cardamom adds cool, creamy spice and orange a faint bright edge: a quiet hotel café at 7 a.m.
+Vanilla custard and fresh espresso in equal measure under a crackled caramel crust, bay a soft hush: a Paris patisserie at closing.
 """
 
 
